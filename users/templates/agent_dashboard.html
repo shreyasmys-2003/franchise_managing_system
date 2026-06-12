@@ -1,0 +1,342 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+     <!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="author" content="DexignLab">
+	<meta name="robots" content="">
+	<meta name="keywords" content="admin, admin dashboard, admin template, analytics, bootstrap, bootstrap 5, bootstrap 5 admin template, modern, responsive admin dashboard, sales dashboard, sass, ui kit, web app, frontend, shop, shop cart, blog">
+	<meta name="description" content="Discover- the ultimate admin dashboard and Bootstrap 5 template. Specially designed for professionals, and for business. MotaAdmin provides advanced features and an easy-to-use interface for creating a top-quality website with frontend">
+	<meta property="og:title" content="MotaAdmin : Admin & Dashboard Template + FrontEnd">
+	<meta property="og:description" content="Discover MotaAdmin - the ultimate admin dashboard and Bootstrap 5 template. Specially designed for professionals, and for business. MotaAdmin provides advanced features and an easy-to-use interface for creating a top-quality website with frontend">
+	<meta property="og:image" content="https://motaadmin.dexignlab.com/xhtml/social-image.png">
+	<meta name="format-detection" content="telephone=no">
+	
+	<!-- Mobile Specific -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	
+	<!-- PAGE TITLE HERE -->
+	<title>Agent_Dashboard</title>
+	
+	<!-- FAVICONS ICON -->
+	<link rel="shortcut icon" type="image/png" href="images/favicon.png">
+	
+    <link href="{% static 'vendor/jqvmap/css/jqvmap.min.css' %}" rel="stylesheet">
+	<link rel="stylesheet" href="{% static 'vendor/chartist/css/chartist.min.css' %}">
+    <link href="{% static 'vendor/bootstrap-select/dist/css/bootstrap-select.min.css' %}" rel="stylesheet">
+   <link href="{% static 'css/style.css' %}" rel="stylesheet">
+	<link href="https://cdn.lineicons.com/2.0/LineIcons.css" rel="stylesheet">
+
+</head>
+<body>
+
+    <!--*******************
+        Preloader start
+    ********************-->
+    <div id="preloader">
+        <div class="sk-three-bounce">
+            <div class="sk-child sk-bounce1"></div>
+            <div class="sk-child sk-bounce2"></div>
+            <div class="sk-child sk-bounce3"></div>
+        </div>
+    </div>
+    <!--*******************
+        Preloader end
+    ********************-->
+
+
+    <!--**********************************
+        Main wrapper start
+    ***********************************-->
+    <div id="main-wrapper">
+
+        <!--**********************************
+            Nav header start
+        ***********************************-->
+        <div class="nav-header">
+            <a href="index.html" class="brand-logo">
+                <img class="logo-abbr" src="./images/logo-white.png" alt="">
+                <img class="logo-compact" src="./images/logo-text-white.png" alt="">
+ <h1 class="text-light" style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">POLICY</h1>            </a>
+
+            <div class="nav-control">
+                <div class="hamburger">
+                    <span class="line"></span><span class="line"></span><span class="line"></span>
+                </div>
+            </div>
+        </div>
+        <!--**********************************
+            Nav header end
+        ***********************************-->
+		
+				<!--**********************************
+            Chat box start
+        ***********************************-->
+		
+		<!--**********************************
+            Chat box End
+        ***********************************-->
+		
+        <!--**********************************
+            Header start
+        ***********************************-->
+        <div class="header">
+            <div class="header-content">
+                <nav class="navbar navbar-expand">
+                    <div class="collapse navbar-collapse justify-content-between">
+                        <div class="header-left">
+                            <div class="search_bar dropdown">
+                                <span class="search_icon p-3 c-pointer" data-bs-toggle="dropdown">
+                                    <i class="mdi mdi-magnify"></i>
+                                </span>
+                                <div class="dropdown-menu p-0 m-0">
+                                    <form>
+                                        <input class="form-control" type="search" placeholder="Search" aria-label="Search">
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+        <!--**********************************
+            Header end ti-comment-alt
+        ***********************************-->
+
+        <!--**********************************
+            Sidebar start
+        ***********************************-->
+        <div class="deznav">
+            <div class="deznav-scroll">
+				<ul class="metismenu" id="menu">
+                    <li class="nav-label first">Agent Menu</li>
+					   <li><a class="" href="agent_dashboard.html" aria-expanded="false">
+							<!-- <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1"><g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><rect x="0" y="0" width="24" height="24"/><rect fill="#000000" x="4" y="4" width="7" height="7" rx="1.5"/><path d="M5.5,13 L9.5,13 C10.3284271,13 11,13.6715729 11,14.5 L11,18.5 C11,19.3284271 10.3284271,20 9.5,20 L5.5,20 C4.67157288,20 4,19.3284271 4,18.5 L4,14.5 C4,13.6715729 4.67157288,13 5.5,13 Z M14.5,4 L18.5,4 C19.3284271,4 20,4.67157288 20,5.5 L20,9.5 C20,10.3284271 19.3284271,11 18.5,11 L14.5,11 C13.6715729,11 13,10.3284271 13,9.5 L13,5.5 C13,4.67157288 13.6715729,4 14.5,4 Z M14.5,13 L18.5,13 C19.3284271,13 20,13.6715729 20,14.5 L20,18.5 C20,19.3284271 19.3284271,20 18.5,20 L14.5,20 C13.6715729,20 13,19.3284271 13,18.5 L13,14.5 C13,13.6715729 13.6715729,13 14.5,13 Z" fill="#000000" opacity="0.3"/></g></svg> -->
+							<span class="nav-text">Dashboard</span>
+						</a>
+                    </li>
+					   <li><a class="" href="{% url 'generationleads' %}" aria-expanded="false">
+							<span class="nav-text">Lead Generation</span>
+						</a>
+                    </li>
+                    <li><a class="" href="{% url 'manageprofile' %}" aria-expanded="false">
+							<span class="nav-text">Manage Profile</span>
+						</a>
+                    </li>
+					 <li><a class="" href="agent_view_leads.html" aria-expanded="false">
+							<span class="nav-text">View Leads</span>
+						</a>
+                    </li>
+					<li><a class="" href="{%  url 'agentlogout' %}" aria-expanded="false">
+							<span class="nav-text">Logout</span>
+						</a>
+                    </li>
+						
+                </ul>
+            </div>
+        </div>
+        <!--**********************************
+            Sidebar end
+        ***********************************-->
+
+        <!--**********************************
+            Content body start
+        ***********************************-->
+        <div class="content-body">
+			<div class="container-fluid">
+                <div class="row">
+					<div class="col-xl-9 col-xxl-12">
+						<div class="row">
+							<div class="col-xl-3 col-xxl-3 col-lg-6 col-sm-6">
+								<div class="card overflow-hidden">
+									<div class="card-body pb-0 px-4 pt-4">
+										<div class="row">
+											<div class="col">
+												<h5 class="mb-1">2000</h5>
+												<span class="text-success">Total Sale</span>
+											</div>
+										</div>
+									</div>
+									<div class="chart-wrapper">
+										<canvas id="areaChart_2" class="chartjs-render-monitor  style-1" height="90"></canvas>
+									</div>
+								</div>
+							</div>
+							<div class="col-xl-3 col-xxl-3 col-lg-6 col-sm-6">
+								<div class="card bg-success	overflow-hidden">
+									<div class="card-body pb-0 px-4 pt-4">
+										<div class="row">
+											<div class="col">
+												<h5 class="text-white mb-1">$14000</h5>
+												<span class="text-white">Total Eraning</span>
+											</div>
+										</div>
+									</div>
+									<div class="chart-wrapper" style="width:100%">
+										<span class="peity-line" data-width="100%">6,2,8,4,3,8,4,3,6,5,9,2</span>
+									</div>
+								</div>
+							</div>
+							<div class="col-xl-3 col-xxl-3 col-lg-6 col-sm-6">
+								<div class="card bg-primary overflow-hidden">
+									<div class="card-body pb-0 px-4 pt-4">
+										<div class="row">
+											<div class="col text-white">
+												<h5 class="text-white mb-1">570</h5>
+												<span>VIEWS OF YOUR PROJECT</span>
+											</div>
+										</div>
+									</div>
+									<div class="chart-wrapper px-2">
+										<canvas id="chart_widget_2" height="100"></canvas>
+									</div>
+								</div>
+							</div>
+							<div class="col-xl-3 col-xxl-3 col-lg-6 col-sm-6">
+								<div class="card overflow-hidden">
+									<div class="card-body px-4 py-4">
+										<h5 class="mb-3">1700 / <small class="text-primary">Sales Status</small></h5>
+										<div class="chart-point">
+											<div class="check-point-area">
+												<canvas id="ShareProfit2"></canvas>
+											</div>
+											<ul class="chart-point-list">
+												<li><i class="fa fa-circle text-primary me-1"></i> 40% Tickets</li>
+												<li><i class="fa fa-circle text-success me-1"></i> 35% Events</li>
+												<li><i class="fa fa-circle text-warning me-1"></i> 25% Other</li>
+											</ul>
+										</div>
+									</div>
+								</div>
+							</div>
+						
+							
+						</div>
+					</div>
+					
+					
+				
+					
+			   </div>
+            </div>
+        </div>
+        <!--**********************************
+            Content body end
+        ***********************************-->
+
+
+        <!--**********************************
+            Footer start
+        ***********************************-->
+        <div class="footer">
+            <div class="copyright">
+                <p>Copyright © Designed &amp; Developed by <a href="http://dexignzone.com/" target="_blank">DexignZone</a> 2023</p>
+            </div>
+        </div>
+        <!--**********************************
+            Footer end
+        ***********************************-->
+		
+        <!--**********************************
+           Support ticket button start
+        ***********************************-->
+
+        <!--**********************************
+           Support ticket button end
+        ***********************************-->
+
+
+    </div>
+    <!--**********************************
+        Main wrapper end
+    ***********************************-->
+
+    <!--**********************************
+        Scripts
+    ***********************************-->
+    <!-- Required vendors -->
+    <script src="{% static 'vendor/global/global.min.js' %}"></script>
+		<script src="{% static 'vendor/bootstrap-select/dist/js/bootstrap-select.min.js' %}"></script>
+    <script src="{% static 'vendor/chart-js/chart.bundle.min.js' %}"></script>
+    <script src="{% static 'js/custom.min.js' %}"></script>
+	<script src="{% static 'js/deznav-init.js' %}"></script>
+	<!-- Apex Chart -->
+		<script src="{% static 'vendor/apexchart/apexchart.js' %}"></script>
+	
+    <!-- Vectormap -->
+	<!-- Chart piety plugin files -->
+    <script src="{% static 'vendor/peity/jquery.peity.min.js' %}"></script>
+	
+    <!-- Chartist -->
+    <script src="{% static 'vendor/chartist/js/chartist.min.js' %}"></script>
+	
+	<!-- Dashboard 1 -->
+		<script src="{% static 'js/dashboard/dashboard-1.js' %}"></script>
+	<!-- Svganimation scripts -->
+	     <script src="{% static 'vendor/svganimation/vivus.min.js' %}"></script>
+    <script src="{% static 'vendor/svganimation/svg.animation.js' %}"></script>
+    
+	<script>
+	function getUrlParams(dParam) {
+		var dPageURL = window.location.search.substring(1),
+			dURLVariables = dPageURL.split('&'),
+			dParameterName,
+			i;
+
+		for (i = 0; i < dURLVariables.length; i++) {
+			dParameterName = dURLVariables[i].split('=');
+
+			if (dParameterName[0] === dParam) {
+				return dParameterName[1] === undefined ? true : decodeURIComponent(dParameterName[1]);
+			}
+		}
+	}
+	
+	(function($) {
+		"use strict"
+
+		var direction =  getUrlParams('dir');
+		if(direction != 'rtl')
+		{direction = 'ltr'; }
+		
+		var dezSettingsOptions = {
+			typography: "roboto",
+			version: "light",
+			layout: "vertical",
+			headerBg: "color_1",
+			navheaderBg: "color_3",
+			sidebarBg: "color_1",
+			sidebarStyle: "full",
+			sidebarPosition: "fixed",
+			headerPosition: "fixed",
+			containerLayout: "wide",
+			direction: direction
+		};
+		
+		new dezSettings(dezSettingsOptions); 
+
+		jQuery(window).on('resize',function(){
+			
+			var sidebar = 'full';
+			var screenWidth = jQuery(window).width();
+			if(screenWidth < 600){
+				sidebar = 'overlay';
+			}else if(screenWidth > 600  && screenWidth < 1199){
+				sidebar = 'mini';
+			}
+			
+			dezSettingsOptions.sidebarStyle = sidebar;
+			
+			new dezSettings(dezSettingsOptions); 
+		});
+		
+	})(jQuery);
+	</script>
+
+</body>
+</html>

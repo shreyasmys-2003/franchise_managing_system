@@ -1,0 +1,242 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en" class="h-100">
+<head>
+
+     <!-- Meta -->
+		<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="author" content="DexignLab">
+	<meta name="robots" content="">
+	<meta name="keywords" content="admin, admin dashboard, admin template, analytics, bootstrap, bootstrap 5, bootstrap 5 admin template, modern, responsive admin dashboard, sales dashboard, sass, ui kit, web app, frontend, shop, shop cart, blog">
+	<meta name="description" content="Discover- the ultimate admin dashboard and Bootstrap 5 template. Specially designed for professionals, and for business. MotaAdmin provides advanced features and an easy-to-use interface for creating a top-quality website with frontend">
+	<meta property="og:title" content="MotaAdmin : Admin & Dashboard Template + FrontEnd">
+	<meta property="og:description" content="Discover MotaAdmin - the ultimate admin dashboard and Bootstrap 5 template. Specially designed for professionals, and for business. MotaAdmin provides advanced features and an easy-to-use interface for creating a top-quality website with frontend">
+	<meta property="og:image" content="https://motaadmin.dexignlab.com/xhtml/social-image.png">
+	<meta name="format-detection" content="telephone=no">
+	
+	<!-- Mobile Specific -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	
+	<!-- PAGE TITLE HERE -->
+	<title>Agent Registration</title>
+	
+	<!-- FAVICONS ICON -->
+	<link rel="shortcut icon" type="image/png" href="images/favicon.png">
+	
+    <link href="{% static 'vendor/jqvmap/css/jqvmap.min.css' %}" rel="stylesheet">
+	<link rel="stylesheet" href="{% static 'vendor/chartist/css/chartist.min.css' %}">
+    <link href="{% static 'vendor/bootstrap-select/dist/css/bootstrap-select.min.css' %}" rel="stylesheet">
+   <link href="{% static 'css/style.css' %}" rel="stylesheet">
+	<link href="https://cdn.lineicons.com/2.0/LineIcons.css" rel="stylesheet">
+
+</head>
+<body class="h-100">
+
+	<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">MotaAdmin</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav me-auto">
+        <!-- <a class="nav-link active" aria-current="page" href="#">Home</a> -->
+      </div>
+
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search..." aria-label="Search">
+        <button class="btn btn-outline-light" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+
+   <div class="login-account">
+		<div class="row h-100">
+			<div class="col-lg-6 align-self-start">
+				<div class="account-info-area" style="background-image: url(images/rainbow.gif)">
+					<div class="login-content">
+						<p class="sub-title">Register in to your admin dashboard with your credentials</p>
+						<h1 class="title">The Evolution of <span>MotaAdmin</span></h1>
+						<p class="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt</p>
+					</div>
+				</div>
+			</div>
+			<div class="col-lg-6 col-md-7 col-sm-12 mx-auto align-self-center">
+				<div class="login-form">
+					<div class="login-head">
+						<h3 class="title">Welcome To Registration</h3>
+						<p>Login page allows users to enter login credentials for authentication and access to secure content.</p>
+					</div>
+					<h6 class="login-title"><span>Register</span></h6>
+					<!-- <div class="row mb-5"> -->
+						<!-- <div class="col-xl-6 col-sm-6">
+							<a href="javascript:void(0);" class="btn btn-outline-danger d-block social-btn">
+							<svg width="16" height="16" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+							<path d="M27.9851 14.2618C27.9851 13.1146 27.8899 12.2775 27.6837 11.4094H14.2788V16.5871H22.1472C21.9886 17.8738 21.132 19.8116 19.2283 21.1137L19.2016 21.287L23.44 24.4956L23.7336 24.5242C26.4304 22.0904 27.9851 18.5093 27.9851 14.2618Z" fill="#4285F4"></path>
+							<path d="M14.279 27.904C18.1338 27.904 21.37 26.6637 23.7338 24.5245L19.2285 21.114C18.0228 21.9356 16.4047 22.5092 14.279 22.5092C10.5034 22.5092 7.29894 20.0754 6.15663 16.7114L5.9892 16.7253L1.58205 20.0583L1.52441 20.2149C3.87224 24.7725 8.69486 27.904 14.279 27.904Z" fill="#34A853"></path>
+							<path d="M6.15656 16.7113C5.85516 15.8432 5.68072 14.913 5.68072 13.9519C5.68072 12.9907 5.85516 12.0606 6.14071 11.1925L6.13272 11.0076L1.67035 7.62109L1.52435 7.68896C0.556704 9.58024 0.00146484 11.7041 0.00146484 13.9519C0.00146484 16.1997 0.556704 18.3234 1.52435 20.2147L6.15656 16.7113Z" fill="#FBBC05"></path>
+							<path d="M14.279 5.3947C16.9599 5.3947 18.7683 6.52635 19.7995 7.47204L23.8289 3.6275C21.3542 1.37969 18.1338 0 14.279 0C8.69485 0 3.87223 3.1314 1.52441 7.68899L6.14077 11.1925C7.29893 7.82856 10.5034 5.3947 14.279 5.3947Z" fill="#EB4335"></path>
+							</svg>
+
+							<span class="ms-1 font-w600 label-color">Sign in with Google</span></a>
+						</div>
+						<div class="col-xl-6 col-sm-6">
+							<a href="javascript:void(0);" class="btn btn-outline-dark d-block apple social-btn">
+							<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 456.008 560.035"><path d="M380.844 297.529c.787 84.752 74.349 112.955 75.164 113.314-.622 1.988-11.754 40.191-38.756 79.652-23.343 34.117-47.568 68.107-85.731 68.811-37.499.691-49.557-22.236-92.429-22.236-42.859 0-56.256 21.533-91.753 22.928-36.837 1.395-64.889-36.891-88.424-70.883-48.093-69.53-84.846-196.475-35.496-282.165 24.516-42.554 68.328-69.501 115.882-70.192 36.173-.69 70.315 24.336 92.429 24.336 22.1 0 63.59-30.096 107.208-25.676 18.26.76 69.517 7.376 102.429 55.552-2.652 1.644-61.159 35.704-60.523 106.559M310.369 89.418C329.926 65.745 343.089 32.79 339.498 0 311.308 1.133 277.22 18.785 257 42.445c-18.121 20.952-33.991 54.487-29.709 86.628 31.421 2.431 63.52-15.967 83.078-39.655"></path></svg>
+							<span class="ms-1 font-w600 label-color">Sign in with Apple</span></a>
+						</div> -->
+					<!-- </div> -->
+					 <form action="{% url 'agentregister' %}" method="post" enctype="multipart/form-data">
+						{% csrf_token %}
+    <div class="row">
+        <div class="mb-3 col-md-6">
+            <label for="agentName" class="form-label">Name</label>
+            <input type="text" class="form-control" id="agentName" name="agentName" placeholder="Enter Name" required>
+        </div>
+        <div class="mb-3 col-md-6">
+            <label for="contactNo" class="form-label">Contact No</label>
+            <input type="tel" class="form-control" id="contactNo" name="contactNo" placeholder="Enter Contact No" required>
+        </div>
+        <div class="mb-3 col-md-6">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" name="email" placeholder="Enter Email" required>
+        </div>
+        <div class="mb-3 col-md-6">
+            <label for="city" class="form-label">City</label>
+            <input type="text" class="form-control" id="city" name="city" placeholder="Enter City" required>
+        </div>
+        <div class="mb-3 col-md-12">
+            <label for="address" class="form-label">Address</label>
+            <textarea class="form-control" id="address" name="address" rows="2" placeholder="Enter Address" required></textarea>
+        </div>
+        <div class="mb-3 col-md-6">
+            <label for="profilePic" class="form-label">Profile Picture</label>
+            <input type="file" class="form-control" id="profilePic" name="profilePic" accept="image/*" required>
+        </div>
+        <div class="mb-3 col-md-6">
+            <label for="aadharPic" class="form-label">Aadhar Picture</label>
+            <input type="file" class="form-control" id="aadharPic" name="aadharPic" accept="image/*" required>
+        </div>
+    </div>
+
+    <h4 class="mt-4 mb-3">Bank Details</h4>
+    <div class="row">
+        <div class="mb-3 col-md-6">
+            <label for="bankName" class="form-label">Bank Name</label>
+            <input type="text" class="form-control" id="bankName" name="bankName" placeholder="Enter Bank Name" required>
+        </div>
+        <div class="mb-3 col-md-6">
+            <label for="ifscCode" class="form-label">IFSC Code</label>
+            <input type="text" class="form-control" id="ifscCode" name="ifscCode" placeholder="Enter IFSC Code" required>
+        </div>
+        <div class="mb-3 col-md-6">
+            <label for="accountNo" class="form-label">Account Number</label>
+            <input type="text" class="form-control" id="accountNo" name="accountNo" placeholder="Enter Account Number" required>
+        </div>
+        <div class="mb-3 col-md-6">
+            <label for="passbookPrint" class="form-label">Passbook Print</label>
+            <input type="file" class="form-control" id="passbookPrint" name="passbookPrint" accept="image/*,application/pdf" required>
+        </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Add Agent</button>
+</form>
+
+
+				</div>
+			</div>
+		</div>
+	</div>
+
+<!--**********************************
+	Scripts
+***********************************-->
+<!-- Required vendors -->
+ <script src="{% static 'vendor/global/global.min.js' %}"></script>
+		<script src="{% static 'vendor/bootstrap-select/dist/js/bootstrap-select.min.js' %}"></script>
+    <script src="{% static 'vendor/chart-js/chart.bundle.min.js' %}"></script>
+    <script src="{% static 'js/custom.min.js' %}"></script>
+	<script src="{% static 'js/deznav-init.js' %}"></script>
+	<!-- Apex Chart -->
+		<script src="{% static 'vendor/apexchart/apexchart.js' %}"></script>
+	
+    <!-- Vectormap -->
+	<!-- Chart piety plugin files -->
+    <script src="{% static 'vendor/peity/jquery.peity.min.js' %}"></script>
+	
+    <!-- Chartist -->
+    <script src="{% static 'vendor/chartist/js/chartist.min.js' %}"></script>
+	
+	<!-- Dashboard 1 -->
+		<script src="{% static 'js/dashboard/dashboard-1.js' %}"></script>
+	<!-- Svganimation scripts -->
+	     <script src="{% static 'vendor/svganimation/vivus.min.js' %}"></script>
+    <script src="{% static 'vendor/svganimation/svg.animation.js' %}"></script>
+    
+	<script>
+	function getUrlParams(dParam) {
+		var dPageURL = window.location.search.substring(1),
+			dURLVariables = dPageURL.split('&'),
+			dParameterName,
+			i;
+
+		for (i = 0; i < dURLVariables.length; i++) {
+			dParameterName = dURLVariables[i].split('=');
+
+			if (dParameterName[0] === dParam) {
+				return dParameterName[1] === undefined ? true : decodeURIComponent(dParameterName[1]);
+			}
+		}
+	}
+	
+	(function($) {
+		"use strict"
+
+		var direction =  getUrlParams('dir');
+		if(direction != 'rtl')
+		{direction = 'ltr'; }
+		
+		var dezSettingsOptions = {
+			typography: "roboto",
+			version: "light",
+			layout: "vertical",
+			headerBg: "color_1",
+			navheaderBg: "color_3",
+			sidebarBg: "color_1",
+			sidebarStyle: "full",
+			sidebarPosition: "fixed",
+			headerPosition: "fixed",
+			containerLayout: "wide",
+			direction: direction
+		};
+		
+		new dezSettings(dezSettingsOptions); 
+
+		jQuery(window).on('resize',function(){
+			
+			var sidebar = 'full';
+			var screenWidth = jQuery(window).width();
+			if(screenWidth < 600){
+				sidebar = 'overlay';
+			}else if(screenWidth > 600  && screenWidth < 1199){
+				sidebar = 'mini';
+			}
+			
+			dezSettingsOptions.sidebarStyle = sidebar;
+			
+			new dezSettings(dezSettingsOptions); 
+		});
+		
+	})(jQuery);
+	</script>
+
+
+</body>
+</html>
